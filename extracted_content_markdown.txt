@@ -1,0 +1,126 @@
+## Page 1
+
+# PRATHMESH SADASHIV PATIL
+
+CONTACT- +91 99230 56710 | Email- [prathmeshpatiltoi@gmail.com](mailto:prathmeshpatiltoi@gmail.com) | [LINKEDIN](https://www.linkedin.com/in/prathmeshpatiltoi/) | [GITHUB](https://github.com/prathmeshpatiltoi)
+
+## SUMMARY:
+Detail-oriented and innovative B.Tech Computer Science Engineering student with hands-on experience in Machine Learning, Android Development, Web Development, and Cloud Computing. Skilled in building and deploying full-stack applications and AI/ML models, with a proven track record in CNN-based image classification, data analysis, and mobile app development. Adept at using Python, Java, TensorFlow, AWS, and other modern development tools to deliver scalable, real-world solutions. Passionate about AI, Generative AI, and end-to-end software development.
+
+---
+
+## TECHNICAL SKILLS:
+**Programming Languages:** Java, Python, JavaScript, C, C++, Dart
+**Mobile Development:** Android (Java/XML), Flutter
+**Web Development:** HTML, CSS, JavaScript, Flask, Django, Bootstrap
+**Frameworks & Libraries:** NumPy, Pandas, Scikit-learn, TensorFlow, Keras, Seaborn, Matplotlib, OpenCV
+**Cloud & DevOps:** AWS (EC2, S3), Azure, API Integration, MLflow
+**Data Science & ML:** Classification, Regression, Clustering, Data Modeling, Data Validation, Data Integration, RAG Pipelines
+**Tools & Platforms:** Git, GitHub, Jupyter, Excel, Canva, AWS Cloud Console, phpMyAdmin
+**Soft Skills:** Leadership, Problem-Solving, Collaboration, Communication
+
+---
+
+## EXPERIENCE :
+**MACHINE LEARNING ENGINEER** - Gatetutor Infoedge Pvt Ltd | July 2025 - Current
+*   Build and fine-tune ML/NLP models for question generation, student performance analysis, and adaptive learning.
+*   Work with large-scale datasets (structured & unstructured) to create insights and improve recommendation systems.
+*   Build automated pipelines for data preprocessing, model training, validation, and deployment.
+
+---
+
+## INTERNSHIPS :
+**ANDROID VIRTUAL INTERNSHIP** - AICTE Eduskills | Sept 2023 - Dec 2023
+*   Built Android apps as part of guided projects using modern mobile frameworks.
+*   Applied industry-relevant best practices in mobile application development.
+
+**AWS VIRTUAL INTERNSHIP** - AICTE Eduskills | April 2024 - June 2024
+*   Gained practical experience with AWS EC2, S3, IAM, and deployment pipelines.
+*   Implemented Cloud Infrastructure Solutions following industry best practices.
+
+**ANDROID DEVELOPMENT INTERNSHIP** - iGap Technologies | July 2024 - August 2024
+*   Enhanced Android applications with Java/XML in Android Studio.
+*   Collaborated with senior developers on real-time projects, improving UI/UX and backend integration.
+
+---
+
+## PROJECTS :
+**Brain Tumor Classification :** [Link]
+**TECH STACK-** Python, OpenCV, TensorFlow, CNN, Flask.
+*   Developed a CNN model to classify brain MRI scans as tumor or non-tumor, achieving 93.8% accuracy through effective preprocessing and training.
+*   Built a Flask web application with real-time image upload and prediction, enabling easy use via a simple browser-based interface.
+
+**Road Accident Risk Prediction using Ensemble Modeling :** [Link]
+**TECH STACK-** Python, LightGBM, XGBoost, Scikit-learn, Pandas, NumPy
+*   Engineered a high-performing regression model to predict road accident risk by creating an optimized ensemble of LightGBM and XGBoost classifiers, achieving a robust Out-of-Fold (OOF) RMSE of 0.0561.
+*   Implemented feature engineering by creating new interaction features (e.g., speed_limit * curvature) and consistently preprocessed data using LabelEncoder to improve predictive accuracy.
+*   Ensured model reliability and prevented overfitting by employing a 5-fold cross-validation strategy, using the resulting OOF predictions to fine-tune the final ensemble weights.
+
+**Climate Change Impact on Birds :** [Link]
+**TECH STACK-** Python, Data Visualization, Linear Regression, Random Forest Regression, SciKit learn, Seaborn, Matplotlib.
+*   Analyzed spatial and environmental data using Python to study the impact of climate change on bird distribution with ML models like Linear Regression and Random Forest Regression using SciKit learn, achieving an F1 score of 0.84.
+*   Performed data preprocessing and visualized migration patterns and species shifts using Matplotlib and Seaborn for effective data visualization.
+
+---
+
+
+## Page 2
+
+**Multi-Role FAQ Chatbot with Hybrid Retrieval Using RAG : [Link]**
+**TECH STACK-** Python, Flask, Streamlit, PyTorch, Transformers, FAISS, Scikit-learn, NumPy,RAG.
+*   Designed and built a modular, multi-role chatbot architecture where each role functions as a standalone microservice with its own RESTful API, ensuring scalability and independent operation.
+*   Developed a hybrid search core using Transformers for semantic understanding and TF-IDF for keyword matching, delivering accurate, real-time responses from dedicated knowledge bases.
+
+**Property Price Predictor : [Link]**
+**TECH STACK-** Python, OpenCV, Tensorflow, CNN.
+*   Applied a CNN-based model to predict real estate prices using image and feature data, combining computer vision and machine learning.
+*   Integrated the model into a Flask web app, enabling users to input details and get real-time price predictions.
+
+**Student Club System : [Link]**
+**TECH STACK-** HTML, CSS, JavaScript, Bootstrap, MySQL, phpMyAdmin.
+*   Designed a dynamic website to manage college club activities, including event updates, announcements, and member registrations.
+*   Executed responsive UI with Bootstrap and integrated MySQL database for storing club data, user info, and event details via phpMyAdmin.
+
+---
+
+**CERTIFICATIONS :**
+
+**Cloud Virtual Internship – AWS Academy [LINK]**
+*   Successfully completed a virtual internship program focused on foundational cloud computing concepts and AWS services.
+
+**Android Developer Virtual Internship – Google [LINK]**
+*   Completed a hands-on virtual internship covering Android application development using modern tools and frameworks.
+
+**Certified AI Foundation Associates – Oracle University [LINK]**
+*   Demonstrated foundational knowledge of key artificial intelligence, machine learning, and deep learning concepts, and an understanding of how to leverage Oracle Cloud Infrastructure (OCI) services for AI workloads.
+
+**Oracle Certified Professional: Data Science 2025 - Oracle University [LINK]**
+*   Demonstrated proficiency in the end-to-end data science workflow on OCI, from data validation and integration to building, training, and deploying machine learning models.
+
+**Oracle Cloud Infrastructure 2025 Certified Generative AI Professional - Oracle University [LINK]**
+*   Certified in advanced Generative AI concepts, including Large Language Models (LLMs) and building RAG (Retrieval-Augmented Generation) pipelines.
+
+**Training Program in Generative AI & Natural Language Processing – GH Raisoni College [LINK]**
+*   Participated in a specialized training program exploring advanced topics in generative AI and NLP, including practical applications and model building.
+
+---
+
+**LEADERSHIP :**
+
+**DIGITAL MEDIA TEAM LEAD :** CODING CLUB, DYP CET
+**MEDIA TEAM LEAD :** MICROSOFT LEARN STUDENT AMBASSADOR DYP CET CHAPTER, DYP CET
+
+---
+
+**EDUCATION :**
+
+**BACHELOR OF TECHNOLOGY - COMPUTER SCIENCE ENGINEERING**
+**INSTITUTION** - DY PATIL COLLEGE OF ENGINEERING AND TECHNOLOGY, KOLHAPUR
+**BATCH** - 2021 - 2025
+**CGPA** - 6.8
+
+**12th MAHARASHTRA HSC BOARD**
+**INSTITUTION** - TARAPUR VIDYA MANDIR AND JUNIOR COLLEGE, TARAPUR
+**BATCH** - 2019 - 2021
+**PERCENTAGE** - 82% | **MHT-CET** - 86 PERCENTILE
+
