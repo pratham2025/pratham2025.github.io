@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#14161f"/>
+    </linearGradient>
+    <linearGradient id="accentGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4ff33" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="600" fill="url(#bgGrad)"/>
+  <circle cx="810" cy="110" r="220" fill="url(#accentGlow)"/>
+
+  <!-- App Window Frame -->
+  <rect x="44" y="42" width="872" height="516" rx="18" fill="#101218" stroke="rgba(255,255,255,0.14)" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <rect x="44" y="42" width="872" height="46" rx="18" fill="#161922"/>
+  <rect x="44" y="72" width="872" height="16" fill="#161922"/>
+  <line x1="44" y1="88" x2="916" y2="88" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Window Dots -->
+  <circle cx="72" cy="65" r="5" fill="#ff5f56"/>
+  <circle cx="90" cy="65" r="5" fill="#ffbd2e"/>
+  <circle cx="108" cy="65" r="5" fill="#27c93f"/>
+
+  <!-- Brand Title in Bar -->
+  <text x="136" y="70" fill="#f4f4f6" font-family="ui-monospace, monospace" font-size="13" font-weight="600">✦ Iris — Local Email Triage &amp; Digest Agent</text>
+  <rect x="720" y="53" width="176" height="24" rx="12" fill="rgba(212,255,51,0.12)" stroke="rgba(212,255,51,0.35)"/>
+  <circle cx="736" cy="65" r="4" fill="#34d399"/>
+  <text x="748" y="69" fill="#d4ff33" font-family="ui-monospace, monospace" font-size="11">OLLAMA · qwen3.5:4b</text>
+
+  <!-- Left Sidebar -->
+  <rect x="44" y="88" width="206" height="470" fill="#0d0f14"/>
+  <line x1="250" y1="88" x2="250" y2="558" stroke="rgba(255,255,255,0.08)"/>
+
+  <rect x="64" y="112" width="166" height="36" rx="10" fill="#d4ff33"/>
+  <text x="86" y="135" fill="#070709" font-family="system-ui, sans-serif" font-size="13" font-weight="700">✦ 6h Briefing</text>
+
+  <rect x="64" y="164" width="166" height="32" rx="8" fill="rgba(255,255,255,0.05)"/>
+  <text x="78" y="185" fill="#f4f4f6" font-family="ui-monospace, monospace" font-size="12">● Action Required</text>
+  <text x="210" y="185" fill="#d4ff33" font-family="ui-monospace, monospace" font-size="12" text-anchor="end">4</text>
+
+  <text x="78" y="224" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="12">● PRs &amp; Alerts</text>
+  <text x="210" y="224" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="12" text-anchor="end">7</text>
+
+  <text x="78" y="256" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="12">● Interviews</text>
+  <text x="210" y="256" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="12" text-anchor="end">2</text>
+
+  <text x="78" y="288" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="12">○ Filtered Noise</text>
+  <text x="210" y="288" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="12" text-anchor="end">31</text>
+
+  <!-- Bottom Local Pipeline Box -->
+  <rect x="64" y="424" width="166" height="112" rx="12" fill="#141720" stroke="rgba(255,255,255,0.08)"/>
+  <text x="78" y="448" fill="#d4ff33" font-family="ui-monospace, monospace" font-size="10">100% LOCAL ENGINE</text>
+  <text x="78" y="470" fill="#f4f4f6" font-family="ui-monospace, monospace" font-size="11">Playwright Sync</text>
+  <text x="78" y="490" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="11">SQLite FTS5 Index</text>
+  <text x="78" y="510" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="11">FastAPI + WinRT</text>
+
+  <!-- Main Triage Feed -->
+  <text x="278" y="124" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="11">SMART TRIAGE QUEUE · OFFLINE GPU INFERENCE</text>
+
+  <!-- Email Card 1 (High Priority) -->
+  <rect x="278" y="142" width="610" height="112" rx="12" fill="#161923" stroke="rgba(212,255,51,0.38)"/>
+  <rect x="296" y="160" width="98" height="22" rx="6" fill="rgba(212,255,51,0.16)"/>
+  <text x="307" y="175" fill="#d4ff33" font-family="ui-monospace, monospace" font-size="10" font-weight="600">URGENT · PROD</text>
+  <text x="410" y="175" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="11">GitHub · PR #42 Review Requested</text>
+  <text x="868" y="175" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="11" text-anchor="end">2m ago</text>
+  <text x="296" y="204" fill="#f4f4f6" font-family="system-ui, sans-serif" font-size="15" font-weight="600">feat: Add 3-stage local LLM triage filter &amp; WinRT toast</text>
+  <text x="296" y="228" fill="#9b9ba8" font-family="system-ui, sans-serif" font-size="12">Digest summary: Unit tests green on Linux CI; ready for final review before merge.</text>
+
+  <!-- Email Card 2 -->
+  <rect x="278" y="270" width="610" height="104" rx="12" fill="#13161e" stroke="rgba(255,255,255,0.09)"/>
+  <rect x="296" y="288" width="90" height="22" rx="6" fill="rgba(52,211,153,0.14)"/>
+  <text x="307" y="303" fill="#34d399" font-family="ui-monospace, monospace" font-size="10" font-weight="600">INTERVIEW</text>
+  <text x="402" y="303" fill="#9b9ba8" font-family="ui-monospace, monospace" font-size="11">Talent Team · Technical Round Invite</text>
+  <text x="296" y="330" fill="#f4f4f6" font-family="system-ui, sans-serif" font-size="15" font-weight="600">ML Systems Interview — Schedule Confirmation</text>
+  <text x="296" y="352" fill="#9b9ba8" font-family="system-ui, sans-serif" font-size="12">Attachment cached locally (invite.ics) · Priority surfaced to Windows Tray</text>
+
+  <!-- Email Card 3 (Noise Filtered) -->
+  <rect x="278" y="390" width="610" height="74" rx="12" fill="#111319" stroke="rgba(255,255,255,0.06)"/>
+  <rect x="296" y="408" width="112" height="20" rx="6" fill="rgba(255,255,255,0.06)"/>
+  <text x="306" y="422" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="10">AUTO-ARCHIVED</text>
+  <text x="424" y="422" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="11">Cold Sales Outreach · 31 similar suppressed</text>
+  <text x="296" y="446" fill="#6c6c78" font-family="system-ui, sans-serif" font-size="13">Filtered by 3-stage local classifier — zero cloud API calls</text>
+
+  <!-- Stack Footer Strip -->
+  <text x="278" y="514" fill="#6c6c78" font-family="ui-monospace, monospace" font-size="11">STACK // Python · FastAPI · React · TypeScript · Tailwind · Ollama · Playwright · SQLite FTS5</text>
+</svg>
